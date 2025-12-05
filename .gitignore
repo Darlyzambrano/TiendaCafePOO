@@ -1,0 +1,6 @@
+# Ignorar binarios y archivos de entorno
+bin/
+*.class
+.idea/
+.vscode/
+*.log
